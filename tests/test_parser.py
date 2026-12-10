@@ -101,4 +101,5 @@ def test_pounds_with_a_decimal_are_kept():
 
 def test_kilograms_with_a_decimal_are_converted_and_rounded():
     tender = parse(tender_text(weight="AT8*G*K*1450.5*14~"))
+    # 1450.5 x 2.20462 = 3197.8013, which rounds to 3197.8
     assert tender.weight_lb == 3197.8
